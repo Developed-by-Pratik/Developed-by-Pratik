@@ -1,6 +1,10 @@
+<div align="center">
+
 # 💫 About Me
 
 Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experience** and an **MSc in Computer Science** (2026, Pune University). I'm passionate about building scalable, robust applications and mentoring junior developers.
+
+</div>
 
 🔭 **Currently Working On:** Advanced Java backend systems, Spring Boot microservices, and modern React frontends  
 🎓 **Education:** MSc Computer Science (2026) - Pune University  
@@ -11,6 +15,8 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 ⚡ **Philosophy:** I believe in writing clean, maintainable code that solves real-world problems. Code is my canvas; innovation is my brush.
 
 ---
+
+<div align="center">
 
 ## 🛠️ Tech Stack
 
@@ -47,9 +53,13 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 ![JUnit](https://img.shields.io/badge/JUnit-%25A162C0.svg?style=for-the-badge&logo=junit5&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+</div>
+
 ---
 
 ## 💼 Professional Highlights
+
+<div align="center">
 
 - **3+ Years of Experience** in Java-based full-stack development
 - **System Design & Architecture:** Built scalable microservices handling 1M+ daily requests
@@ -57,18 +67,26 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 - **Team Leadership:** Mentored junior developers and led feature implementation across teams
 - **Open Source Contributions:** Active contributor to Java and Spring ecosystems
 
+</div>
+
 ---
 
 ## 📚 Key Projects & Contributions
+
+<div align="center">
 
 - Building enterprise-grade applications with Spring Boot and React
 - Designing microservices architectures with Kafka and Docker
 - Optimizing database queries and implementing caching strategies
 - Developing RESTful APIs with comprehensive documentation
 
+</div>
+
 ---
 
 ## 📊 GitHub Statistics
+
+<div align="center">
 
 ### 📈 Activity Metrics
 
@@ -90,9 +108,7 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 | **SQL** | ⭐⭐⭐⭐⭐ | 3+ years |
 | **TypeScript** | ⭐⭐⭐⭐ | 1.5+ years |
 
----
-
-## 🏆 Achievements & Recognition
+### 🏆 Achievements & Recognition
 
 | Achievement | Status |
 |-------------|--------|
@@ -103,11 +119,17 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 | **Blog Writer** | ✅ 10+ articles |
 | **Conference Speaker** | ✅ Yes |
 
+</div>
+
 ---
 
 ## ✍️ Dev Philosophy
 
+<div align="center">
+
 > "Every line of code tells a story. Mine tells a story of continuous learning, innovation, and a commitment to building solutions that matter."
+
+</div>
 
 ---
 
@@ -119,11 +141,7 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white&style=for-the-badge)](https://github.com/Developed-by-Pratik)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:pratikkakade.in@gmail.com)
 
-</div>
-
 ---
-
-<div align="center">
 
 *Last Updated: 2026* | *Proudly crafted with ❤️*
 
