@@ -49,35 +49,6 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 
 ---
 
-## 📊 GitHub Statistics
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-    </td>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Developed-by-Pratik&theme=dark&hide_border=false" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
-
-### 🔝 Language Distribution
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&theme=dark&hide_border=false&layout=compact&include_all_commits=true&count_private=true)
-
-### 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Developed-by-Pratik&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iampratikkakade/)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Developed-by-Pratik)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:your.email@example.com)
-
----
-
 ## 💼 Professional Highlights
 
 - **3+ Years of Experience** in Java-based full-stack development
@@ -97,21 +68,31 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 
 ---
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=dark&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=38bdae&icon_color=8dd3fc&rank_icon=github&hide=stars&card_width=500)
+
+![Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&theme=dark&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=38bdae&layout=donut-vertical&card_width=500)
+
+---
+
+## 🏆 Achievements & Recognition
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Developed-by-Pratik&theme=radical&no-frame=true&margin-w=4&row=1&column=7)
+
+---
+
 ## ✍️ Dev Philosophy
 
 > "Every line of code tells a story. Mine tells a story of continuous learning, innovation, and a commitment to building solutions that matter."
 
 ---
 
-### 🎯 2024-2025 Goals
-- [ ] Deepen expertise in distributed system design
-- [ ] Contribute to high-impact open-source projects
-- [ ] Master advanced Spring framework patterns
-- [ ] Achieve AWS Solutions Architect certification
+## 🌐 Connect With Me
 
----
-
-[![](https://visitcount.itsvg.in/api?id=Developed-by-Pratik&icon=5&color=2)](https://visitcount.itsvg.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/iampratikkakade/)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white&style=for-the-badge)](https://github.com/Developed-by-Pratik)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:pratikkakade.in@gmail.com)
 
 ---
 
