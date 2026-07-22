@@ -70,15 +70,23 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=dark&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=38bdae&icon_color=8dd3fc&rank_icon=github&hide=stars&card_width=500)
+<div align="center">
 
-![Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&theme=dark&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=38bdae&layout=donut-vertical&card_width=500)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&theme=midnight-purple&hide_border=true&layout=compact&include_all_commits=true&count_private=true)
+
+</div>
 
 ---
 
 ## 🏆 Achievements & Recognition
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Developed-by-Pratik&theme=radical&no-frame=true&margin-w=4&row=1&column=7)
+<div align="center">
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Developed-by-Pratik&theme=radical&no-frame=true&margin-w=8&row=2&column=4)
+
+</div>
 
 ---
 
@@ -90,10 +98,18 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 
 ## 🌐 Connect With Me
 
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/iampratikkakade/)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white&style=for-the-badge)](https://github.com/Developed-by-Pratik)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:pratikkakade.in@gmail.com)
 
+</div>
+
 ---
 
+<div align="center">
+
 *Last Updated: 2026* | *Proudly crafted with ❤️*
+
+</div>
