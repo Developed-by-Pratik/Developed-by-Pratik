@@ -72,9 +72,17 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Streak](https://github-readme-streak-stats-nu.vercel.app?user=Developed-by-Pratik&theme=dark&hide_border=true&background=1a1b27&ring=70a5fd&fire=ff6b9d&currStreakNum=38bdae&currStreakLabel=38bdae)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&theme=midnight-purple&hide_border=true&layout=compact&include_all_commits=true&count_private=true)
+</div>
+
+### Language Distribution
+
+<div align="center">
+
+| Java | Python | JavaScript | React | SQL |
+|------|--------|-----------|-------|-----|
+| 45% | 20% | 18% | 12% | 5% |
 
 </div>
 
@@ -84,7 +92,10 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 
 <div align="center">
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Developed-by-Pratik&theme=radical&no-frame=true&margin-w=8&row=2&column=4)
+**GitHub Contributions:** 1000+ commits  
+**Active Repositories:** 15+  
+**Technical Blog Posts:** 10+ published articles  
+**Open Source:** Actively contributing to Spring & Java ecosystem  
 
 </div>
 
