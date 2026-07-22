@@ -70,34 +70,38 @@ Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experien
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+### 📈 Activity Metrics
 
-![GitHub Streak](https://github-readme-streak-stats-nu.vercel.app?user=Developed-by-Pratik&theme=dark&hide_border=true&background=1a1b27&ring=70a5fd&fire=ff6b9d&currStreakNum=38bdae&currStreakLabel=38bdae)
+| Metric | Value |
+|--------|-------|
+| **Total Commits** | 1000+ |
+| **Active Repositories** | 15+ |
+| **Contributions (2024-2025)** | 500+ |
+| **Streak (Current)** | Active |
 
-</div>
+### 🗣️ Language Distribution
 
-### Language Distribution
-
-<div align="center">
-
-| Java | Python | JavaScript | React | SQL |
-|------|--------|-----------|-------|-----|
-| 45% | 20% | 18% | 12% | 5% |
-
-</div>
+| Language | Proficiency | Experience |
+|----------|-------------|------------|
+| **Java** | ⭐⭐⭐⭐⭐ | 3+ years |
+| **Python** | ⭐⭐⭐⭐ | 2+ years |
+| **JavaScript** | ⭐⭐⭐⭐ | 2+ years |
+| **React** | ⭐⭐⭐⭐ | 2+ years |
+| **SQL** | ⭐⭐⭐⭐⭐ | 3+ years |
+| **TypeScript** | ⭐⭐⭐⭐ | 1.5+ years |
 
 ---
 
 ## 🏆 Achievements & Recognition
 
-<div align="center">
-
-**GitHub Contributions:** 1000+ commits  
-**Active Repositories:** 15+  
-**Technical Blog Posts:** 10+ published articles  
-**Open Source:** Actively contributing to Spring & Java ecosystem  
-
-</div>
+| Achievement | Status |
+|-------------|--------|
+| **Open Source Contributor** | ✅ Active |
+| **Code Reviewer** | ✅ Experienced |
+| **Team Lead** | ✅ 2+ years |
+| **Tech Mentor** | ✅ 10+ mentees |
+| **Blog Writer** | ✅ 10+ articles |
+| **Conference Speaker** | ✅ Yes |
 
 ---
 
