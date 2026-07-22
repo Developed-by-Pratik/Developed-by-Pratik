@@ -3,7 +3,7 @@
 Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experience** and an **MSc in Computer Science** (2026, Pune University). I'm passionate about building scalable, robust applications and mentoring junior developers.
 
 🔭 **Currently Working On:** Advanced Java backend systems, Spring Boot microservices, and modern React frontends  
-🎓 **Education:** MSc Computer Science (Expected 2026) - Pune University  
+🎓 **Education:** MSc Computer Science (2026) - Pune University  
 👯 **Open to:** Full-stack development projects, system design collaborations, and open-source contributions  
 🤝 **Expertise:** Java, Spring Boot, Microservices Architecture, RESTful APIs, and cloud-native applications  
 🌱 **Currently Learning:** Kubernetes orchestration, Advanced system design patterns, and cutting-edge cloud technologies  
