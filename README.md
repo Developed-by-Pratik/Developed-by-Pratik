@@ -1,66 +1,83 @@
-# Hi, I'm Pratik Kakade 👋
+<div align="center">
 
-**Java Full Stack Developer** | **MSc Computer Science, 2026**
+# Pratik Kakade
 
-I build scalable, maintainable applications with Java, Spring Boot, React, and modern cloud-native tools. I enjoy backend architecture, clean APIs, and turning complex problems into reliable systems.
+### Java Full-Stack Developer · Spring Boot · React · Cloud-Native Applications
 
-## 🚀 Current Focus
+<a href="https://www.linkedin.com/in/iampratikkakade/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/Developed-by-Pratik"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="mailto:pratikkakade.in@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 
-- Advanced Java backend systems and Spring Boot microservices
-- REST API design, system design, and application architecture
-- React and TypeScript for modern web experiences
-- Docker, Kubernetes, AWS, and production-ready deployments
-- Data structures and algorithms
+</div>
 
-## 🛠️ Tech Stack
+## 👋 About
 
-### Backend
+Java full-stack developer focused on building scalable backend systems, intuitive web applications, and maintainable software. My work spans Java, Spring Boot, REST APIs, React, databases, and cloud-native tooling. I am currently pursuing an MSc in Computer Science and actively strengthening my skills in system design, microservices, and production-ready engineering.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+- 🎓 MSc Computer Science — 2026
+- 🧩 Interests: backend architecture, system design, APIs, and DSA
+- 🤝 Open to: full-stack development, backend engineering, collaboration, and open source
+- 📫 Email: [pratikkakade.in@gmail.com](mailto:pratikkakade.in@gmail.com)
 
-### Frontend
+## 🧰 Technical Skills
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Data & DevOps
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## 📌 Featured Work
-
-- [**dsa-practice**](https://github.com/Developed-by-Pratik/dsa-practice) — Java solutions and DSA practice
-- [**neetcode-submissions**](https://github.com/Developed-by-Pratik/neetcode-submissions) — My NeetCode problem submissions
-- [**ecommerce-project**](https://github.com/Developed-by-Pratik/ecommerce-project) — Java-based ecommerce application
-- [**employee-management-system**](https://github.com/Developed-by-Pratik/employee-management-system) — Employee management application
-- [**Spring-Framework-Full-Course**](https://github.com/Developed-by-Pratik/Spring-Framework-Full-Course) — Notes and code from a Spring Framework course
-- [**My-Portfolio**](https://github.com/Developed-by-Pratik/My-Portfolio) — My personal portfolio website
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=swagger&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-## 🤝 Let's Connect
+## 🚀 Featured Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iampratikkakade/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Developed-by-Pratik)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratikkakade.in@gmail.com)
+| Project | Description | Technologies |
+|---|---|---|
+| [**ecommerce-project**](https://github.com/Developed-by-Pratik/ecommerce-project) | Java-based ecommerce application with core shopping workflows | Java, Spring ecosystem |
+| [**employee-management-system**](https://github.com/Developed-by-Pratik/employee-management-system) | Application for managing employee records and organizational operations | Java, SQL |
+| [**Spring Framework Full Course**](https://github.com/Developed-by-Pratik/Spring-Framework-Full-Course) | Structured notes and code for learning the Spring Framework | Java, Spring |
+| [**DSA Practice**](https://github.com/Developed-by-Pratik/dsa-practice) | Collection of data structures and algorithms solutions | Java |
+| [**NeetCode Submissions**](https://github.com/Developed-by-Pratik/neetcode-submissions) | Java solutions to NeetCode-style coding problems | Java, DSA |
+| [**Portfolio**](https://github.com/Developed-by-Pratik/My-Portfolio) | Personal portfolio website and web-development showcase | HTML, CSS, JavaScript |
 
-> *I believe in writing clean, maintainable code and building solutions that make a difference.*
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
+
+</div>
+
+## 🌱 Currently Learning
+
+- Microservices architecture and inter-service communication
+- Kubernetes, Docker, and cloud deployment workflows
+- API security and scalable system design
+- Advanced React patterns and modern frontend tooling
+- Data structures, algorithms, and technical interview preparation
+
+## 🤝 Connect
+
+I am open to project collaborations, open-source contributions, and opportunities in Java/backend/full-stack engineering.
+
+- [LinkedIn](https://www.linkedin.com/in/iampratikkakade/)
+- [Email](mailto:pratikkakade.in@gmail.com)
+- [GitHub](https://github.com/Developed-by-Pratik)
+
+<div align="center">
+
+### "Build software that is simple, reliable, and useful."
+
+<img src="https://komarev.com/ghpvc/?username=Developed-by-Pratik&style=flat-square&color=0A66C2&label=Profile+Views" alt="Profile views" />
+
+</div>
