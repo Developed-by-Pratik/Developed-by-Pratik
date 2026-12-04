@@ -12,7 +12,7 @@
 
 ## 👋 About
 
-Java full-stack developer focused on building scalable backend systems, intuitive web applications, and maintainable software. My work spans Java, Spring Boot, REST APIs, React, databases, and cloud-native tooling. I am currently pursuing an MSc in Computer Science and actively strengthening my skills in system design, microservices, and production-ready engineering.
+Java full-stack developer focused on building scalable backend systems, intuitive web applications, and maintainable software. My work spans Java, Spring Boot, REST APIs, React, databases, and cloud-native applications.
 
 - 🎓 MSc Computer Science — 2026
 - 🧩 Interests: backend architecture, system design, APIs, and DSA
@@ -53,8 +53,11 @@ Java full-stack developer focused on building scalable backend systems, intuitiv
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true&cache_seconds=86400" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&layout=compact&theme=transparent&hide_border=true&langs_count=8&cache_seconds=86400" />
+[![GitHub followers](https://img.shields.io/github/followers/Developed-by-Pratik?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/Developed-by-Pratik)
+
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDeveloped-by-Pratik&query=%24.public_repos&label=Public%20repositories&color=0A66C2&style=for-the-badge&logo=github)](https://github.com/Developed-by-Pratik?tab=repositories)
+
+[![Latest commit](https://img.shields.io/github/last-commit/Developed-by-Pratik/ecommerce-project?style=for-the-badge&logo=github&label=Latest%20project%20commit&color=6DB33F)](https://github.com/Developed-by-Pratik/ecommerce-project)
 
 </div>
 
@@ -63,7 +66,7 @@ Java full-stack developer focused on building scalable backend systems, intuitiv
 - Microservices architecture and inter-service communication
 - Kubernetes, Docker, and cloud deployment workflows
 - API security and scalable system design
-- Advanced React patterns and modern frontend tooling
+- Advanced React patterns and modern frontend workflows
 - Data structures, algorithms, and technical interview preparation
 
 ## 🤝 Connect
