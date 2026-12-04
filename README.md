@@ -1,124 +1,66 @@
-# 💫 About Me
+# Hi, I'm Pratik Kakade 👋
 
-Hi! I'm a **Java Full Stack Developer** with **3+ years of professional experience** and an **MSc in Computer Science** (2026, Pune University). I'm passionate about building scalable, robust applications and mentoring junior developers.
+**Java Full Stack Developer** | **MSc Computer Science, 2026**
 
-🔭 **Currently Working On:** Advanced Java backend systems, Spring Boot microservices, and modern React frontends  
-🎓 **Education:** MSc Computer Science (2026) - Pune University  
-👯 **Open to:** Full-stack development projects, system design collaborations, and open-source contributions  
-🤝 **Expertise:** Java, Spring Boot, Microservices Architecture, RESTful APIs, and cloud-native applications  
-🌱 **Currently Learning:** Kubernetes orchestration, Advanced system design patterns, and cutting-edge cloud technologies  
-💬 **Ask Me About:** Java development, Spring ecosystem, system architecture, code optimization, or mentoring beginners  
-⚡ **Philosophy:** I believe in writing clean, maintainable code that solves real-world problems. Code is my canvas; innovation is my brush.
+I build scalable, maintainable applications with Java, Spring Boot, React, and modern cloud-native tools. I enjoy backend architecture, clean APIs, and turning complex problems into reliable systems.
 
----
+## 🚀 Current Focus
+
+- Advanced Java backend systems and Spring Boot microservices
+- REST API design, system design, and application architecture
+- React and TypeScript for modern web experiences
+- Docker, Kubernetes, AWS, and production-ready deployments
+- Data structures and algorithms
 
 ## 🛠️ Tech Stack
 
-### **Backend**
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring%20Data-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-%2300ADD8.svg?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
+### Backend
 
-### **Frontend**
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-### **Databases**
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+### Frontend
 
-### **Cloud & DevOps**
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### **Tools & Frameworks**
-![Maven](https://img.shields.io/badge/Maven-%23C71610.svg?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-%25A162C0.svg?style=for-the-badge&logo=junit5&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+### Data & DevOps
 
----
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 💼 Professional Highlights
+## 📌 Featured Work
 
-- **3+ Years of Experience** in Java-based full-stack development
-- **System Design & Architecture:** Built scalable microservices handling 1M+ daily requests
-- **Code Quality:** Advocate for TDD and clean code principles
-- **Team Leadership:** Mentored junior developers and led feature implementation across teams
-- **Open Source Contributions:** Active contributor to Java and Spring ecosystems
+- [**dsa-practice**](https://github.com/Developed-by-Pratik/dsa-practice) — Java solutions and DSA practice
+- [**neetcode-submissions**](https://github.com/Developed-by-Pratik/neetcode-submissions) — My NeetCode problem submissions
+- [**ecommerce-project**](https://github.com/Developed-by-Pratik/ecommerce-project) — Java-based ecommerce application
+- [**employee-management-system**](https://github.com/Developed-by-Pratik/employee-management-system) — Employee management application
+- [**Spring-Framework-Full-Course**](https://github.com/Developed-by-Pratik/Spring-Framework-Full-Course) — Notes and code from a Spring Framework course
+- [**My-Portfolio**](https://github.com/Developed-by-Pratik/My-Portfolio) — My personal portfolio website
 
----
+## 📊 GitHub Stats
 
-## 📚 Key Projects & Contributions
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-- Building enterprise-grade applications with Spring Boot and React
-- Designing microservices architectures with Kafka and Docker
-- Optimizing database queries and implementing caching strategies
-- Developing RESTful APIs with comprehensive documentation
+## 🤝 Let's Connect
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iampratikkakade/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Developed-by-Pratik)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratikkakade.in@gmail.com)
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-### 📈 Activity Metrics
-
-| Metric | Value |
-|--------|-------|
-| **Total Commits** | 1000+ |
-| **Active Repositories** | 15+ |
-| **Contributions (2024-2025)** | 500+ |
-| **Streak (Current)** | Active |
-
-### 🗣️ Language Distribution
-
-| Language | Proficiency | Experience |
-|----------|-------------|------------|
-| **Java** | ⭐⭐⭐⭐⭐ | 3+ years |
-| **Python** | ⭐⭐⭐⭐ | 2+ years |
-| **JavaScript** | ⭐⭐⭐⭐ | 2+ years |
-| **React** | ⭐⭐⭐⭐ | 2+ years |
-| **SQL** | ⭐⭐⭐⭐⭐ | 3+ years |
-| **TypeScript** | ⭐⭐⭐⭐ | 1.5+ years |
-
-### 🏆 Achievements & Recognition
-
-| Achievement | Status |
-|-------------|--------|
-| **Open Source Contributor** | ✅ Active |
-| **Code Reviewer** | ✅ Experienced |
-| **Team Lead** | ✅ 2+ years |
-| **Tech Mentor** | ✅ 10+ mentees |
-| **Blog Writer** | ✅ 10+ articles |
-| **Conference Speaker** | ✅ Yes |
-
-</div>
-
----
-
-## ✍️ Dev Philosophy
-
-> "Every line of code tells a story. Mine tells a story of continuous learning, innovation, and a commitment to building solutions that matter."
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/iampratikkakade/)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white&style=for-the-badge)](https://github.com/Developed-by-Pratik)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:pratikkakade.in@gmail.com)
-
----
-
-*Last Updated: 2026* | *Proudly crafted with ❤️*
+> *I believe in writing clean, maintainable code and building solutions that make a difference.*
