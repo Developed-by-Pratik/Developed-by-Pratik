@@ -51,12 +51,11 @@ Java full-stack developer focused on building scalable backend systems, intuitiv
 
 ## 📈 GitHub Activity
 
-<div align="center">
+The third-party stats-card service used for dynamic activity images can be rate-limited or temporarily unavailable. For reliable, up-to-date activity, use GitHub's built-in profile pages:
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Developed-by-Pratik&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developed-by-Pratik&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
-
-</div>
+- [Contribution activity](https://github.com/Developed-by-Pratik?tab=overview#contributions-calendar)
+- [Repositories and languages](https://github.com/Developed-by-Pratik?tab=repositories)
+- [Contribution history](https://github.com/Developed-by-Pratik?tab=overview)
 
 ## 🌱 Currently Learning
 
